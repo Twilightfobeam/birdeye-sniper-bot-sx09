@@ -1,4 +1,4 @@
-# 
+# Get the ultimate birdeye sniper bot with MEV-optimized birdeye sniper bot | multi-chain-support + liquidity-pool-analysis. Featuring multi-chain-support and
 
 
 
